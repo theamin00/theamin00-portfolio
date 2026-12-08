@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: fira;
+    src: url("../assets/font/FiraCode-VariableFont_wght.ttf") format("truetype");
+}
+body{
+    font-family: fira, sans-serif;
+   background: var(--bg-color);
+color: var(--heading-color);
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+button, input, textarea, select{
+    font-family: fira, sans-serif;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+ul{
+    list-style: none;
+}
+

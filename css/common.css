@@ -1,0 +1,245 @@
+/* ============================ Scrollbar styles ===============================*/
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+  border-radius: 15px;
+}
+
+/* ============================ common styles ===============================*/
+
+:root {
+  --bg-color: #282c33;
+  --text-color: #abb2bf;
+  --heading-color: #ffffff;
+  --scrollbar-track: #2f353d;
+  --scrollbar-thumb: linear-gradient(180deg, #c23ec2 0%, #c778dd 100%);
+  --scrollbar-thumb-hover: linear-gradient(180deg, #c23ec2 100%, #c778dd 0%);
+}
+
+body.light {
+  --bg-color: #f4f1eb;
+  --text-color: #4b5563;
+  --heading-color: #282c33;
+  --scrollbar-track: #353b411c;
+  --scrollbar-thumb: linear-gradient(180deg, #c23ec2 100%, #c778dd 0%);
+  --scrollbar-thumb-hover: #cf23ff;
+}
+
+body,
+body * {
+  transition-duration: 0.4s;
+  transition-timing-function: ease;
+  scroll-behavior: smooth;
+}
+body {
+  animation: up 1s 1;
+  transition: all 0.4s;
+  scroll-behavior: smooth;
+}
+@keyframes up {
+  0% {
+    transform: scale(-1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+/* ============================Header styles ============================*/
+
+.main-header {
+  padding: 30px 15%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  background: var(--bg-color);
+  width: 100%;
+  z-index: 999;
+  top: 0;
+  transition: all 0.4s;
+  animation: transform-x 1s 1;
+}
+@keyframes transform-x {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(0.5);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+/* logo */
+.main-header .logo-wrapper {
+  display: flex;
+  gap: 6px;
+}
+.my-logo {
+  width: 32px;
+}
+
+/* navigation list */
+.main-header .nav-list {
+  display: flex;
+  gap: 1rem;
+}
+.main-header .nav-list .nav-link {
+  padding: 0 0 0.5rem;
+  color: var(--text-color);
+  transition: all 0.3s;
+  cursor: pointer;
+  display: inline-block;
+}
+/* active link */
+.main-header .nav-list .nav-link.active {
+  color: var(--heading-color);
+}
+/* hover effect */
+.main-header .nav-list .nav-link:hover {
+  color: var(--heading-color);
+  font-size: 1rem;
+  gap: 4px;
+  text-shadow: 5px 5px 20px #c778dd;
+}
+.main-header .nav-list .nav-link:active {
+  transform: scale(0.94);
+  opacity: 0.85;
+}
+
+/* sharp style */
+.sharp-sign {
+  color: #c778dd;
+}
+.title-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+.title {
+  display: flex;
+  font-size: 2rem;
+  font-weight: 400;
+  position: relative;
+}
+.title::after {
+  content: "";
+  width: 400px;
+  height: 1px;
+  background: #c778dd;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 108%;
+}
+.sharp {
+  color: #c778dd;
+}
+.link {
+  transition: color 0.3s;
+}
+.link:hover {
+  color: #c778dd;
+}
+.link:active {
+  transform: scale(0.94);
+  text-shadow: 0 0 10px white;
+}
+.theme-toggle {
+  background: transparent;
+  border: none;
+  color: var(--text-color);
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.theme-toggle:hover {
+  color: var(--heading-color);
+}
+
+/* ============================ Fixed Social Icons ============================*/
+
+.social-container {
+  position: fixed;
+  z-index: 1000;
+  left: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.social-line {
+  width: 1px;
+  height: 150px;
+  background: var(--text-color);
+  margin-bottom: 10px;
+}
+.social-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.social-link {
+  color: var(--text-color);
+  font-size: 1.3rem;
+  transition: all 0.3s;
+  &:hover {
+    color: var(--heading-color);
+  }
+}
+/* ============================== footer style =================================*/
+
+.main-footer {
+  width: 70%;
+  margin: 0 auto;
+  margin-bottom: 1.7rem;
+  margin-top: 7.5rem;
+}
+.logo-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 1rem;
+}
+.logo-footer {
+  align-items: center;
+  width: 30px;
+  margin-bottom: 1.2rem;
+}
+.copyright-text {
+  text-align: center;
+  color: var(--text-color);
+  margin-top: 3rem;
+}
+
+
+/* ================= Hamburger Menu ================= */
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  color: var(--heading-color);
+  font-size: 1.5rem;
+  cursor: pointer;
+}

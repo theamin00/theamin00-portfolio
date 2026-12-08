@@ -1,0 +1,393 @@
+
+/* ============================Banner styles ============================*/
+
+.amin-banner-container {
+  display: flex;
+  align-items: center;
+  width: 70%;
+  margin: 0 auto;
+  gap: 2rem;
+  justify-content: space-between;
+  padding-top: 4rem;
+  height: 100dvh;
+}
+
+/* left */
+.amin-banner-container .left-section .banner-title {
+  font-size: 2.4rem;
+}
+.banner-title-hilight {
+  color: #c778dd;
+}
+.banner-text {
+  margin: 2rem 0;
+  color: var(--text-color);
+  font-size: 1.2rem;
+}
+.banner-link {
+  display: inline-block;
+  border: 1px solid #c778dd;
+  padding: 5px 10px;
+ background: var(--bg-color);
+  transition: all 0.3s;
+  border-radius: 7px;
+  font-size: 15px;
+  color: var(--heading-color);
+  border-radius: 10px;
+}
+.banner-link:hover {
+  border-radius: 15px;
+ box-shadow: 0 10px 20px black;
+border: 1px solid var(--heading-color);
+  background: rgba(199, 120, 221, 0.2);
+  transform: translateY(-5px);
+}
+.banner-link:active {
+  transform: translateY(4px) scale(0.96);
+  box-shadow: inset 0 3px 10px black;
+  border: 1px solid #c778dd;
+  background: rgba(199, 120, 221, 0.4);
+}
+/* Right */
+.amin-banner-container .right-section {
+  position: relative;
+}
+.brand-text {
+  position: relative;
+  padding: 5px 25px;
+  text-align: center;
+  top: -30px;
+  background: var(--bg-color);
+  border: 1px solid #c778dd;
+  border-radius: 10px;
+}
+.amin-text {
+  color: #c778dd;
+  font-weight: bolder;
+}
+.banner-shape {
+  position: absolute;
+  top: 30px;
+  right: -60px;
+  z-index: -1;
+  animation: move 1s infinite alternate;
+}
+@keyframes move {
+  100% {
+    filter: hue-rotate(360deg);
+  }
+}
+.my-picture {
+  width: 410px;
+  height: 320px;
+}
+/* ============================ slogan box styles ============================*/
+.slogan {
+  text-align: center;
+}
+.slogan-box {
+  display: inline-block;
+  border: 1px solid var(--text-color);
+  margin: 0 auto;
+  padding: 1.5rem 2rem;
+  position: relative;
+  color: #c778dd;
+}
+.quote.quote {
+  position: absolute;
+  width: 35px;
+}
+
+.quote.left-quote {
+  top: -20px;
+  left: 10px;
+}
+.quote.right-quote {
+  bottom: -10px;
+  right: 10px;
+}
+
+/* ============================ Project card styles ============================*/
+.container{
+    width: 70%;
+    margin: 0 auto;
+    margin-top: 7rem;
+    margin-bottom: 4rem;
+    position: relative;
+}
+.projects-list {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+.project-card {
+  border: 1.5px solid var(--text-color);
+  border-radius: 15px;
+  transition: all 0.3s;
+  &:hover{
+box-shadow: 0 10px 20px black;
+transform: translateY(-3px);
+border: 1px solid var(--heading-color);
+  }
+}
+.project-img {
+  width: 305px;
+  justify-content: center;
+  display: block;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+.project-technologies {
+  border-block: 1px solid var(--text-color);
+color: var(--text-color);
+  padding: 0.5rem;
+  text-align: center;
+}
+
+/* details info */
+.project-info-box {
+  padding: 1rem;
+}
+.project-name {
+  text-align: center;
+}
+.project-text {
+  margin: 1rem 0;
+  color: var(--text-color);
+  text-align: center;
+}
+.project-btn {
+  margin: 0 auto;
+  text-align: center;
+  border: 1px solid #c778dd;
+  transition: all 0.3s;
+  width: 110px;
+  border-radius: 7px;
+  padding: 5px;
+}
+.project-btn:hover {
+  border: 1px solid var(--text-color);
+box-shadow: 0 10px 20px black;
+  background: rgba(199, 120, 221, 0.45);
+  border-radius: 15px;
+  transform: translateY(-5px);
+}
+.project-btn:active {
+  transform: scale(0.94);
+  box-shadow: inset 0 0 6px white;
+}
+.project-link:hover {
+  color: var(--heading-color);
+}
+.project-link:active {
+ color: var(--heading-color);
+}
+
+/* Projects shapes */
+
+.project-shapes{
+  position: absolute;
+  left: -2.5%;
+}
+
+/* ============================== skills =================================*/
+.skill-container .title::after {
+    width: 300px;
+}
+
+.skill-container {
+  margin: 0 auto;
+  width: 70%;
+}
+
+.skills-list-wrapper {
+  display: flex;
+  gap: 2rem;
+  align-items: stretch;
+}
+
+.skills-column {
+  display: flex;
+   min-width: 0;
+   margin: 0 auto;
+}
+
+.skills-box {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--text-color);
+  margin-bottom: 1.5rem;
+    box-sizing: border-box;
+}
+
+.box-header {
+  border-bottom: 1px solid var(--text-color);
+  padding: 1.3rem;
+  text-align: center;
+  margin: 0;
+}
+
+.box-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  color: var(--text-color);
+  padding: 0.5rem;
+  padding: 1rem;
+}
+
+.box-content p {
+  margin: 0;
+}
+
+/* ============================== About style =================================*/
+
+.about-container {
+  width: 70%;
+  margin: 7rem auto;
+  position: relative;
+}
+.about-container .title-box .title::after {
+  width: 400px;
+}
+
+.about-wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 3rem;
+}
+/*==== left ====*/
+.about-description {
+ color: var(--text-color);
+  margin-bottom: 1.5rem;
+}
+.about-button {
+  display: inline-block;
+  border: 1px solid #c778dd;
+  padding: 8px 12px;
+  margin-top: 2rem;
+  transition: all 0.3s;
+  border-radius: 10px;
+}
+.about-button:hover {
+box-shadow: 0 10px 20px black;
+border: 1px solid var(--heading-color);
+  background: rgba(199, 120, 221, 0.21);
+  border-radius: 15px;
+  transform: translateY(-5px);
+}
+.about-button:active {
+  transform: scale(0.94);
+  box-shadow: inset 0 2px 8px black;
+}
+.about-button:hover {
+  color: var(--heading-color);
+}
+.about-button:active {
+  color: var(--heading-color);
+}
+
+/*==== right ====*/
+
+.right-section {
+  text-align: right;
+  margin-top: -76px;
+  position: relative;
+}
+.amin-img {
+  width: 300px;
+  border-bottom: 2px solid #c778dd;
+}
+.second-shape {
+  position: absolute;
+  top: 35px;
+  right: 200px;
+}
+
+/* About shape style */
+
+.about-shape{
+  width: 150px;
+  height: 150px;
+  border: 3px solid #c778dd;
+  position: absolute;
+  right: -28%;
+  bottom: 80px;
+  animation: move 2s infinite alternate;
+
+}
+@keyframes move {
+  100% {
+    filter: hue-rotate(360deg);
+  }
+}
+/* ============================== Contact style =================================*/
+
+.contact-container {
+  width: 70%;
+  margin: 7rem auto;
+  position: relative;
+}
+.contact-container .title-box .title::after {
+  width: 200px;
+}
+.contact-wrapper {
+  display: flex;
+}
+.contact-container .contact-section {
+  width: 50%;
+}
+.contact-description {
+  color: var(--text-color);
+  margin-bottom: 2rem;
+}
+.contact-section .right-section {
+  text-align: right;
+  margin-top: 1rem;
+  align-self: flex-end;
+}
+.message-box {
+ border: 1px solid var(--text-color);
+  display: inline-block;
+  padding: 1rem;
+  text-align: left;
+  margin-top: 1.5rem;
+  transition: all 0.3s;
+  border-radius: 10px;
+}
+.message-box:hover {
+  background: #abb2bf2c;
+  border-radius: 13px;
+box-shadow: 0 8px 20px black;
+border: 1px solid var(--heading-color);
+}
+.message-header-title {
+  margin-bottom: 5px;
+  padding: 5px;
+  text-align: center;
+  font-weight: 300;
+  font-size:large ;
+}
+.social-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.73rem;
+}
+.social-link {
+  color: var(--text-color);
+  &:hover {
+    color: var(--heading-color);
+  }
+}
+
+/* contact shape */
+
+.contact-shapes{
+  position: absolute;
+  left: -25%;
+  bottom: 100px;
+}
+
+
